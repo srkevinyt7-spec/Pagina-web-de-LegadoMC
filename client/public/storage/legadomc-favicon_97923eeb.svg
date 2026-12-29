@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LegadoMC">
+  <defs>
+    <linearGradient id="gold" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe68b"/>
+      <stop offset=".48" stop-color="#f5a524"/>
+      <stop offset="1" stop-color="#c66712"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#14200f"/>
+  <path d="M32 7 53 15v15c0 13-8.6 22.7-21 28C19.6 52.7 11 43 11 30V15l21-8Z" fill="url(#gold)"/>
+  <path d="m24 20 16 16m0-16L24 36M21 40l3 3m16-3 3-3" stroke="#19240f" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="32" cy="45" r="3" fill="#19240f"/>
+</svg>
