@@ -5,7 +5,7 @@ import { API_ENABLED, STATIC_MODE } from "@/lib/staticMode";
 import { STATIC_ANNOUNCEMENTS } from "@/lib/staticAnnouncements";
 import { Camera, ImagePlus } from "lucide-react";
 
-const zones = ["Spawn de LegadoMC", "Mina segura", "Mina PvP", "Warp PvP"];
+const zones = ["Spawn de LegadoMC", "Mundo principal", "Mundo de minería", "Tu base con protecciones"];
 
 export default function Gallery() {
   const query = trpc.announcements.list.useQuery({ limit: 30 }, { enabled: API_ENABLED });
