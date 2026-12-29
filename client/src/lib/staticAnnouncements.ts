@@ -32,11 +32,11 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
     id: -2,
     slug: "guia-de-inicio",
-    title: "Empieza bien: entra, reclama Guardian y crea tu cuenta",
+    title: "Empieza bien: entra, reclama Paladin gratis y crea tu cuenta",
     excerpt:
-      "Los primeros pasos en LegadoMC: conéctate, escribe /vipgratis, mira tus misiones y registra tu cuenta web para comentar.",
+      "Los primeros pasos en LegadoMC: conéctate, escribe /vipgratis, abre /quests y registra tu cuenta web para comentar.",
     content:
-      "Si llegas por primera vez (Java o Bedrock): entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar tu rango Guardian de bienvenida, y usa /misiones para ver tus primeros objetivos de mobs, pesca, cultivo y minería.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
+      "Si llegas por primera vez (Java o Bedrock): entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar el rango Paladin gratis por 15 días, y usa /quests para ver tus misiones y objetivos.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
     category: "actualizacion",
     imageUrl: null,
     imageSpoiler: false,

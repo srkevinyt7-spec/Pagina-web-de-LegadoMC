@@ -25,7 +25,7 @@ export async function getMinecraftStatus(): Promise<MinecraftStatus> {
       playersOnline: Number(data.players?.online ?? 0),
       playersMax: Number(data.players?.max ?? 0),
       version: data.version ?? null,
-      motd: data.motd?.clean?.join(" ") ?? null,
+      motd: (data.motd?.clean?.join(" ") ?? null)?.replace(/[^\p{L}\p{N} ]/gu, " ").replace(/\s+/g, " ").trim() || null,
       icon: data.icon ?? null,
       software: data.software ?? null,
       checkedAt,

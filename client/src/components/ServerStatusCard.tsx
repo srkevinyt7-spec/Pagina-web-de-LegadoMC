@@ -31,6 +31,7 @@ export default function ServerStatusCard({ compact = false }: { compact?: boolea
     window.setTimeout(() => setCopied(false), 1600);
   };
   const status = STATIC_MODE ? directStatus : query.data;
+  const cleanMotd = status?.motd ? status.motd.replace(/[^\p{L}\p{N} ]/gu, " ").replace(/\s+/g, " ").trim() : null;
   return (
     <div className={`rounded-3xl border border-white/10 bg-[#182315] ${compact ? "p-5" : "p-7"}`}>
       <div className="flex flex-wrap items-center justify-between gap-4">
@@ -45,7 +46,7 @@ export default function ServerStatusCard({ compact = false }: { compact?: boolea
         <div className="rounded-2xl bg-white/[.045] p-4"><p className="text-xs text-white/45">Versión</p><p className="mt-1 font-bold text-white">{status?.version ? `${status.version}${status.software ? ` · ${status.software}` : ""}` : "—"}</p></div>
         <div className="rounded-2xl bg-white/[.045] p-4"><p className="text-xs text-white/45">Dirección</p><button onClick={copy} className="mt-1 inline-flex max-w-full items-center gap-2 truncate font-mono text-sm font-bold text-[#ffd36b]" title="Copiar IP"><Copy className="h-3.5 w-3.5 shrink-0" />{copied ? "Copiada" : SERVER_IP}</button></div>
       </div>
-      {status?.motd && <p className="mt-4 text-sm leading-6 text-[#ffe3a4]/80">“{status.motd}”</p>}<p className="mt-4 text-xs text-white/40">Última comprobación: {status?.checkedAt ? new Date(status.checkedAt).toLocaleTimeString("es-VE", { hour: "2-digit", minute: "2-digit" }) : "—"}. Actualización automática cada minuto.</p>
+      {cleanMotd && <p className="mt-4 text-sm leading-6 text-[#ffe3a4]/80">{cleanMotd}</p>}<p className="mt-4 text-xs text-white/40">Última comprobación: {status?.checkedAt ? new Date(status.checkedAt).toLocaleTimeString("es-VE", { hour: "2-digit", minute: "2-digit" }) : "—"}. Actualización automática cada minuto.</p>
     </div>
   );
 }
