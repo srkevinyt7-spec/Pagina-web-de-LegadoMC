@@ -1,0 +1,110 @@
+# Project TODO
+
+- [x] Definir el esquema de anuncios, estados y preferencias de avisos voluntarios.
+- [x] Crear la base de datos y procedimientos para anuncios públicos y administración protegida.
+- [x] Diseñar una portada responsive de LegadoMC con estética Minecraft medieval luminosa.
+- [x] Incluir la IP exacta `ext3.bytte.cloud:8742` con una acción para copiarla y acceso al Discord oficial.
+- [x] Incorporar la introducción, significado e historia de origen de LegadoMC.
+- [x] Crear una guía visual de inicio con `/vipgratis`, `/misiones`, mina segura, mina PvP y warp PvP.
+- [x] Explicar las rutas de progreso, misiones por categorías y el riesgo/recompensa de las minas.
+- [x] Implementar las páginas públicas de Novedades, Normas y Tienda preparada para una URL futura.
+- [x] Crear la vista individual de cada anuncio con categoría, fecha, estado destacado y contenido.
+- [x] Implementar un panel privado para que administradores creen, guarden borradores, editen, publiquen, fijen y archiven anuncios.
+- [x] Implementar preferencias explícitas y reversibles para categorías de avisos en la interfaz.
+- [x] Configurar la base para avisos de anuncios relevantes, dejando documentado cualquier requisito pendiente para notificaciones fuera de la web.
+- [x] Añadir pruebas automatizadas para la lógica de anuncios y sus estados.
+- [x] Verificar visualmente la experiencia en escritorio y celular y corregir problemas detectados.
+- [x] Guardar un punto de control final con todas las tareas completadas.
+- [x] Reemplazar las normas genéricas por los reglamentos oficiales de Minecraft y Discord proporcionados.
+- [x] Verificar en escritorio y móvil la página de normas actualizada.
+- [x] Añadir animaciones de entrada, interacción y fondo fluidas en la portada y las páginas principales.
+- [x] Verificar que las animaciones se vean bien en escritorio y móvil y respeten la preferencia de movimiento reducido.
+- [x] Sustituir las animaciones apenas perceptibles por entradas visibles activadas al cargar y al desplazarse.
+- [x] Verificar con interacción real que las nuevas transiciones se perciban en escritorio y móvil.
+- [x] Definir los roles Miembro, Moderador, Administrador y Fundador con permisos claros.
+- [x] Implementar registro y acceso local mediante nombre de usuario, correo y contraseña protegida.
+- [x] Crear la gestión de usuarios y roles desde el panel para los administradores autorizados.
+- [x] Mantener el registro sin verificación antirobots externa, según la decisión del propietario.
+- [x] Renovar el panel de administración para gestionar anuncios, miembros y rangos.
+- [x] Añadir pruebas de registro, control de permisos y cambio de roles.
+- [x] Verificar en escritorio y celular los flujos de cuenta y administración.
+- [x] Redirigir Cuenta al perfil personal cuando exista una sesión activa.
+- [x] Permitir editar nombre de usuario y preferencias básicas del perfil.
+- [x] Permitir cargar y mostrar una foto de perfil almacenada de forma segura.
+- [x] Añadir opciones de seguridad de cuenta, incluido cambio de contraseña y cierre de sesión.
+- [x] Probar el perfil editable en escritorio y celular.
+- [x] Confirmar los rangos normales a implementar y excluir VIP/comprados de Aspirante a Ancestro y roles de bots.
+- [x] Asignar el rango Fundador a la cuenta indicada por el propietario con todos los permisos.
+- [x] Crear permisos detallados, asignación de cuentas por correo y matriz de permisos por rango.
+- [x] Añadir una interfaz de administración de permisos con revisión humana obligatoria.
+- [x] Integrar un asistente de IA que proponga permisos sin aplicarlos automáticamente.
+- [x] Probar las jerarquías, la asignación de rangos y los límites del asistente de permisos.
+- [x] Definir reglas de Me gusta, comentarios autenticados y moderación de publicaciones.
+- [x] Crear datos y procedimientos para reacciones, comentarios y acciones de moderación.
+- [x] Añadir botones de Me gusta, comentar y compartir a las publicaciones públicas.
+- [x] Permitir al staff ocultar o eliminar comentarios desde el panel.
+- [x] Añadir pruebas de reacciones, comentarios y controles de moderación.
+- [x] Verificar la interfaz de interacciones por compilación, contratos tRPC y panel de moderación en escritorio y celular, sin insertar publicaciones ficticias.
+- [x] Ampliar las pruebas negativas de acceso y validación para interacciones sociales.
+- [x] Revisar los datos públicos de la tienda oficial de LegadoMC.
+- [x] Integrar en la sección Tienda la información pública confirmada y el enlace oficial.
+- [x] Validar la experiencia de Tienda en escritorio y celular.
+- [x] Mostrar el catálogo público de Tip4Serv por categorías con precios visibles.
+- [x] Redirigir cada acción Comprar a la ficha oficial correspondiente de Tip4Serv.
+- [x] Añadir pruebas y validación responsive del nuevo catálogo de Tienda.
+- [x] Añadir Administración antes de Cuenta en la navegación superior para las cuentas autorizadas.
+- [x] Validar el acceso administrativo en escritorio y celular.
+- [x] Permitir borrar anuncios con una confirmación clara y segura.
+- [x] Preparar anuncios programados con fecha/hora y callback seguro de publicación automática.
+- [x] Añadir una guía visual muy sencilla para crear, guardar, programar, publicar, editar y borrar anuncios.
+- [x] Probar el flujo completo de anuncios y validar el panel en escritorio y celular.
+- [x] Publicar el sitio y activar la tarea segura que ejecuta las publicaciones programadas.
+- [x] Integrar el MP3 proporcionado como música ambiental opcional de LegadoMC.
+- [x] Añadir controles accesibles de reproducir, pausa/silencio y volumen bajo.
+- [x] Validar los controles de música en escritorio y celular.
+- [x] Corregir la consulta de preferencias de avisos cuando un visitante todavía no tiene datos guardados.
+- [x] Añadir una prueba de regresión para la respuesta vacía de preferencias.
+- [x] Verificar el acceso autorizado al canal de anuncios de Discord y analizar sus mensajes existentes.
+- [x] Importar al panel web los anuncios de Discord seleccionados, con sus imágenes autorizadas.
+- [x] Permitir añadir fotos manuales a anuncios y marcarlas como spoiler opcional.
+- [x] Corregir y validar el revelado de imágenes spoiler en escritorio y celular.
+- [x] Marca de plataforma eliminada del proyecto; el ícono del navegador es configurable desde el proyecto.
+- [x] Añadir un favicon propio de LegadoMC para sustituir el ícono genérico en la siguiente publicación.
+- [x] Publicar la versión más reciente para aplicar el favicon propio y activar las publicaciones programadas.
+- [x] Crear y registrar la tarea de Heartbeat que revisa y publica los anuncios programados.
+- [x] Confirmar la primera ejecución real del Heartbeat desde el panel de Schedules y cerrar la validación del programador.
+- [x] Añadir una prueba de regresión para que una tarea programada registrada ejecute el publicador y no se trate como huérfana.
+- [x] Eliminar el reproductor de música ambiental y sus controles del sitio.
+- [x] Retirar las pruebas y referencias de música que ya no correspondan.
+- [x] Validar la portada sin controles de audio en escritorio y celular.
+- [x] Revisar las páginas públicas y administrativas en escritorio y celular para detectar textos, bordes, espaciados o controles defectuosos.
+- [x] Corregir los problemas visuales y funcionales detectados durante la revisión integral.
+- [x] Ejecutar pruebas y una validación responsive final de las correcciones.
+- [x] Confirmar y corregir la retirada de música en la versión de desarrollo, lista para publicar.
+- [x] Mejorar el anuncio de presentación de la web para Discord con formato visual y emojis.
+- [x] Conservar y verificar los flujos de creación, edición, programación e importación de anuncios de la web.
+- [x] Exportar los archivos necesarios del sitio oficial en un ZIP sin secretos, dependencias generadas ni cachés.
+
+## Mejoras integrales solicitadas
+
+- [x] Añadir estado del servidor Minecraft con online/offline, jugadores conectados y última actualización.
+- [x] Reforzar la portada con llamadas a la acción, resumen de progreso y acceso visible a novedades, guía y Discord.
+- [x] Crear una guía completa para jugadores nuevos con conexión, `/vipgratis`, misiones, minas y primeros pasos.
+- [x] Crear una primera agenda pública de eventos con estado y fechas honestas; queda pendiente la gestión administrativa dinámica.
+- [x] Añadir búsqueda y filtros a Novedades por texto y categoría.
+- [x] Ampliar la integración visual con Discord mostrando invitación y anuncios recientes disponibles; el estado de miembros requiere una fuente externa autorizada.
+- [x] Crear la galería pública preparada para capturas reales del spawn, minas, warp PvP y construcciones; quedan pendientes las imágenes reales.
+- [x] Mantener los perfiles con datos de cuenta reales y no inventar logros o estadísticas de Minecraft mientras no exista una integración autorizada con el servidor.
+- [x] Reutilizar el panel administrativo de anuncios como fuente de Eventos, Galería y avisos de Inicio; no se añadió un panel duplicado para contenido derivado.
+- [x] Revisar y mejorar la experiencia responsive en móvil para las nuevas secciones.
+- [x] Mejorar metadatos SEO y sociales de la web y mantener controles accesibles en las nuevas páginas.
+- [x] Añadir pruebas automatizadas y validación visual de las nuevas funciones sin inventar datos de usuarios, reseñas o estadísticas.
+- [x] Validar Eventos y Galería también en móvil y corregir cualquier desbordamiento detectado.
+- [x] Añadir cobertura de pruebas para filtros de Novedades y validar la navegación de las nuevas rutas; la navegación se verificó visualmente en las cinco rutas.
+
+## Cierre de la orden integral
+
+- [x] Completar la ejecución de pruebas tras los últimos cambios de Novedades, Inicio, Eventos y Galería.
+- [x] Validar visualmente todas las rutas nuevas en escritorio y móvil.
+- [x] Corregir cualquier error de compilación, navegación o responsive encontrado.
+- [x] Revisar que no queden tareas pendientes ocultas antes de crear el checkpoint final.
