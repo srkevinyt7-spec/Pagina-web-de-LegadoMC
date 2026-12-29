@@ -2,6 +2,7 @@ import { Bell, BellRing, Check, Loader2, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { trpc } from "@/lib/trpc";
+import { API_ENABLED, STATIC_MODE } from "@/lib/staticMode";
 
 type Preferences = { important: boolean; updates: boolean; events: boolean; community: boolean };
 const initialPreferences: Preferences = { important: true, updates: false, events: false, community: false };
@@ -19,7 +20,7 @@ export function NotificationBell() {
   const [visitorId, setVisitorId] = useState("");
   const [preferences, setPreferences] = useState<Preferences>(initialPreferences);
   const [enabled, setEnabled] = useState(false);
-  const existing = trpc.notificationPreferences.get.useQuery({ visitorId }, { enabled: Boolean(visitorId) });
+  const existing = trpc.notificationPreferences.get.useQuery({ visitorId }, { enabled: API_ENABLED && Boolean(visitorId) });
   const save = trpc.notificationPreferences.save.useMutation();
 
   useEffect(() => setVisitorId(visitorKey()), []);
@@ -39,6 +40,8 @@ export function NotificationBell() {
     if (nextEnabled && !canEnable) toast.error("El navegador no permitió los avisos.", { description: "Puedes cambiarlos desde la configuración del navegador." });
     else toast.success(canEnable ? "Preferencias de avisos guardadas" : "Avisos desactivados");
   };
+
+  if (STATIC_MODE) return null;
 
   return (
     <div className="relative">

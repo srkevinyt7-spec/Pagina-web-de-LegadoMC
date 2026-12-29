@@ -1,7 +1,7 @@
 export const SERVER_IP = "ext3.bytte.cloud:8742";
 export const DISCORD_URL = "https://discord.gg/D4Ah4prfxN";
-export const HERO_IMAGE = "/storage/legadomc-aventura_143642f5.jpeg";
-export const ISLAND_IMAGE = "/storage/legadomc-isla_1d327a93.jpeg";
+export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-aventura.svg`;
+export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla.svg`;
 
 export const missionPaths = [
   { title: "Misiones de mobs", text: "Enfrenta criaturas y cumple metas de combate a tu propio ritmo." },

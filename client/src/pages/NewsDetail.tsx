@@ -2,6 +2,8 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { categoryLabels, categoryStyles } from "@/lib/site";
 import { trpc } from "@/lib/trpc";
+import { API_ENABLED, STATIC_MODE } from "@/lib/staticMode";
+import { findStaticAnnouncement } from "@/lib/staticAnnouncements";
 import AnnouncementInteractions from "@/components/AnnouncementInteractions";
 import AnnouncementImage from "@/components/AnnouncementImage";
 import { ArrowLeft, CalendarDays, Star } from "lucide-react";
@@ -9,14 +11,14 @@ import { Link, useRoute } from "wouter";
 
 export default function NewsDetail() {
   const [, params] = useRoute("/novedades/:slug");
-  const announcement = trpc.announcements.bySlug.useQuery({ slug: params?.slug ?? "" }, { enabled: Boolean(params?.slug) });
-  const item = announcement.data;
+  const announcement = trpc.announcements.bySlug.useQuery({ slug: params?.slug ?? "" }, { enabled: API_ENABLED && Boolean(params?.slug) });
+  const item = STATIC_MODE ? findStaticAnnouncement(params?.slug ?? "") : announcement.data;
 
   return (
     <div className="min-h-screen bg-[#10180e] text-white">
       <SiteHeader />
       <main className="pt-20"><section className="container py-14 sm:py-20">
-        {announcement.isLoading ? <div className="mx-auto h-96 max-w-3xl animate-pulse rounded-3xl bg-white/5" /> : item ? (
+        {!STATIC_MODE && announcement.isLoading ? <div className="mx-auto h-96 max-w-3xl animate-pulse rounded-3xl bg-white/5" /> : item ? (
           <article className="mx-auto max-w-3xl">
             <Link href="/novedades" className="inline-flex items-center gap-2 text-sm font-bold text-[#ffd36b] transition hover:-translate-x-1"><ArrowLeft className="h-4 w-4" />Todas las novedades</Link>
             <div className="mt-9 rounded-[2rem] border border-white/10 bg-[#182315] p-7 sm:p-11">

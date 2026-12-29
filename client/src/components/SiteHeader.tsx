@@ -5,6 +5,7 @@ import { Link, useLocation } from "wouter";
 import { toast } from "sonner";
 import { NotificationBell } from "./NotificationBell";
 import { trpc } from "@/lib/trpc";
+import { API_ENABLED } from "@/lib/staticMode";
 import { primaryNavigation } from "@/lib/navigation";
 
 export function copyServerIp() {
@@ -17,7 +18,7 @@ export function copyServerIp() {
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [location] = useLocation();
-  const account = trpc.auth.me.useQuery();
+  const account = trpc.auth.me.useQuery(undefined, { enabled: API_ENABLED });
   const accountHref = account.data ? "/mi-cuenta" as const : "/cuenta" as const;
   const navigation = primaryNavigation(account.data, accountHref);
 
