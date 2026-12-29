@@ -31,27 +31,34 @@ export const ruleGroups = [
 ];
 
 export const minecraftRules = [
-  { title: "Respeta a todos", body: "Prohibido insultar, acosar, discriminar o burlarse de otros jugadores o del staff." },
-  { title: "Nada de trampas", body: "Sin hacks, x-ray, fly, speed, autoclickers ni clientes que den ventaja. Solo mods visuales permitidos (Labymod, Optifine, Badlion)." },
-  { title: "No destruyas lo ajeno", body: "Prohibido griefear, robar construcciones y explotar bugs. Si encuentras un fallo, repórtalo al staff." },
-  { title: "PvP con reglas", body: "Solo en zonas habilitadas o con acuerdo entre jugadores. Nada de atacar AFK, en construcción o con tpakill." },
-  { title: "Respeta las zonas protegidas", body: "No construyas ni rompas en el spawn ni en terrenos protegidos de otros jugadores." },
-  { title: "Una cuenta por jugador", body: "Prohibido usar multicuentas para evadir sanciones o acumular ventajas." },
-  { title: "Sin estafas ni robos", body: "Prohibido estafar en intercambios, ventas o servicios entre jugadores." },
-  { title: "Granjas con rendimiento", body: "Granjas y máquinas permitidas mientras no generen lag. Si lo hacen, el staff puede reducirlas o eliminarlas." },
-  { title: "No te hagas pasar por staff", body: "Si no tienes el rol, no des órdenes ni finjas ser moderador. Reporta por los canales oficiales." },
-  { title: "Chat limpio", body: "Nada de spam, flood, publicidad no autorizada ni lenguaje ofensivo o de odio." },
+  { title: "Respetá a todos", body: "No insultes, no acoses, no discrimines a jugadores ni al staff. Venimos a jugar, no a pelear." },
+  { title: "Sin spam ni flood", body: "No repitas lo mismo mil veces. No escribas TODO EN MAYÚSCULAS. Nada de publicidad sin permiso." },
+  { title: "Lenguaje limpio", body: "Nada de insultos, vulgaridades ni odio. En el servidor se habla bien." },
+  { title: "Nada de hacks ni trampas", body: "Prohibido: x-ray (ver minerales a través de paredes), fly (volar sin permiso), speed (correr rapidísimo), autoclicker (clicks automáticos) y cualquier cliente no autorizado. Solo se permite: Labymod, OptiFine o Badlion. ¿Usás trampas? Te vas con la trampa." },
+  { title: "No rompas lo ajeno", body: "Nada de grief (destruir lo de otros), dupear (duplicar items) ni abusar de errores del servidor. ¿Encontrás un bug? Avisá al staff. Usarlo en tu ventaja = castigo." },
+  { title: "PvP solo con permiso", body: "Pelear solo donde está permitido o si el otro acepta. Nada de atacar a alguien quieto (AFK), construyendo, o recién llegado (tp-kill)." },
+  { title: "Respetá las zonas protegidas", body: "Si una zona dice «protegida» o es el spawn: no construyas, no rompas, no toques." },
+  { title: "Granjas sin lag", body: "Hacé granjas tranquilas. Si tu granja traba el servidor, la reducimos o la eliminamos." },
+  { title: "Una sola cuenta", body: "1 jugador = 1 cuenta. Nada de cuentas extra (alts) para evadir sanciones." },
+  { title: "Nada de estafas ni robos", body: "No robes. No mientas para quedarte con items de otro jugador en un intercambio o venta." },
+  { title: "Ban inmediato", body: "DDoS (tirar abajo el servidor), doxing (publicar datos privados), links maliciosos y máquinas de lag hechas a propósito: ban directo, sin aviso." },
+  { title: "No finjas ser staff", body: "Si no tenés el rol, no des órdenes ni finjas ser moderador. ¿Ves a alguien haciéndose pasar por staff? Reportalo por ticket." },
+  { title: "Reglas oficiales de Minecraft", body: "Además de estas normas, valen los Términos de Uso oficiales de Minecraft." },
+  { title: "Hacé caso al staff", body: "Lo que decide el staff es final. ¿No estás de acuerdo? Apelá con respeto por los canales oficiales." },
+  { title: "Sin excusas", body: "«No lo vi» no sirve. Está acá, fijado. «No sabía» no sirve. Está explicado simple. «Era joda» no sirve si molesta a otros. Si rompés una norma: advertencia → mute (silencio) → kick (expulsión) → ban, según la gravedad. Decide el staff." },
 ];
 
 export const discordRules = [
-  { title: "Respeto ante todo", body: "Trata a todos con educación. Insultos, burlas y discriminación están prohibidos." },
-  { title: "Sin spam ni flood", body: "No repitas mensajes ni inundas los canales. Junta tus ideas en un solo mensaje cuando puedas." },
-  { title: "Nada de publicidad sin permiso", body: "Links de otros servidores, productos o redes solo con aprobación del staff." },
-  { title: "Cada tema en su canal", body: "Publica en el canal que corresponde. Los mensajes fuera de lugar pueden moverse o borrarse." },
-  { title: "Contenido para todos", body: "Nada de NSFW, gore, violencia gráfica ni contenido perturbador." },
-  { title: "Privacidad primero", body: "No compartas información personal tuya ni de otros. El doxing lleva ban permanente." },
-  { title: "Voz con respeto", body: "Sin ruidos, gritos ni earrape en los canales de voz. Cuida el oído de los demás." },
-  { title: "Sin suplantaciones", body: "Nada de hacerse pasar por otro miembro o por el staff. Dudas y apelaciones, por ticket o DM oficial." },
+  { title: "Respetá a todos", body: "Trata bien a todos. No insultes. No te burles. No discrimines a nadie por su género, raza, religión o cómo es. ¿No te cae bien alguien? Ignoralo. Fin." },
+  { title: "Sin spam ni flood", body: "No mandes lo mismo 50 veces seguidas. No llenes el canal de mensajes cortos. ¿Tenés algo para decir? Escribilo en un solo mensaje." },
+  { title: "Nada de publicidad sin permiso", body: "No compartas links de otros servidores, productos o redes sociales sin permiso del staff. Publicidad disfrazada también es publicidad. Se borra." },
+  { title: "Cada mensaje en su canal", body: "Cada canal tiene un tema. Hablá del tema que corresponde. ¿Escribiste en el canal equivocado? Se mueve o se borra el mensaje." },
+  { title: "Contenido para todas las edades", body: "Nada de contenido adulto (NSFW), sangre fuerte (gore) ni cosas perturbadoras. Hay menores en el servidor. Cuidemos el espacio." },
+  { title: "Datos personales: prohibido", body: "No publiques dirección, teléfono, fotos ni datos privados de otra persona. Eso es doxing: ban permanente. Tampoco publiques tus datos. Nadie bueno te los va a pedir por acá." },
+  { title: "En voz: tranquilo", body: "Hablá claro y a volumen normal. Nada de música fuerte, gritos ni micrófono con ruido de fondo. El earrape (grito/ronchido al oído) está prohibido." },
+  { title: "No te hagas pasar por otro", body: "No uses el nombre ni la foto de otro miembro, streamer o staff para engañar. Sé vos mismo. Siempre." },
+  { title: "Hacé caso al staff", body: "Si un moderador te dice algo, hacelo. ¿No estás de acuerdo? Reclamá con respeto por ticket o privado. Insultar al staff agrava todo." },
+  { title: "Sin excusas", body: "«No lo vi» no sirve. Está acá, fijado. «No sabía» no sirve. Está explicado simple. «Era joda» no sirve si molesta a otros. Si rompés una norma: advertencia → mute (silencio) → kick (expulsión) → ban, según la gravedad. Decide el staff." },
 ];
 
 export const categoryLabels = {
