@@ -10,7 +10,7 @@ const steps = [
   { number: "03", title: "Mira tus misiones", text: "Usa /quests para ver tus misiones activas, explorar categorías y seguir objetivos con recompensas.", icon: BookOpenCheck },
   { number: "04", title: "Elige tu riesgo", text: "El mundo principal es Survival en difícil. El mundo de minería guarda recursos extra fuera del spawn para quienes quieren ir a buscarlos más lejos.", icon: Pickaxe },
   { number: "05", title: "Crea tu cuenta web", text: "En el menú entra a Cuenta y regístrate: tu perfil se guarda en este navegador y te permite comentar las novedades.", icon: ShieldCheck },
-  { number: "06", title: "Vota por LegadoMC", text: "Usa /votar dentro del servidor para apoyar a LegadoMC en las listas y ganar Vote Key y XP extra cada día.", icon: BookOpenCheck },
+  { number: "06", title: "Vota por LegadoMC", text: "Vota desde la sección Votar de la web o con /votar dentro del servidor para apoyar a LegadoMC y ganar Vote Key y XP cada día.", icon: BookOpenCheck },
 ];
 
 export default function Guide() {

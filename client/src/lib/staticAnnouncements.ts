@@ -7,7 +7,7 @@ export type StaticAnnouncement = {
   title: string;
   excerpt: string;
   content: string;
-  category: "actualizacion" | "evento" | "importante" | "comunidad";
+  category: "servidor" | "web" | "tienda" | "actualizacion" | "evento" | "comunidad" | "importante";
   imageUrl: string | null;
   imageSpoiler: boolean;
   isFeatured: boolean;
@@ -16,6 +16,18 @@ export type StaticAnnouncement = {
 
 export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
+    id: -14,
+    slug: "sistema-de-votos-en-la-web",
+    title: "Nuevo sistema de votos en la web",
+    excerpt: "Vota por LegadoMC desde la sección Votar: 3 sitios, registro diario y progreso x/3 con Vote Key + XP en el servidor.",
+    content: "Estrenamos el sistema de votos de la web: entra a la sección Votar, elige uno de los 3 sitios (Minecraft-MP, MinecraftServers.org y Minecraft-Server-List), vota y marca tu progreso del día.\n\nCada voto cuenta dentro del servidor: recibes Vote Key y XP, igual que con /votar en el juego. Tu registro diario se guarda en tu navegador y se reinicia cada día. ¡A votar!",
+    category: "web",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T21:00:00.000Z",
+  },
+  {
     id: -1,
     slug: "tema-amarillo-e-imagenes-nuevas",
     title: "Tema amarillo e imágenes nuevas en el sitio",
@@ -23,7 +35,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "La web cambió de verde a dorado y estrenó imágenes: nuevo fondo al atardecer, isla oficial y banner de la tienda.",
     content:
       "Renovamos la imagen del sitio: el tema verde se fue y ahora todo es ámbar y dorado, desde los fondos hasta los botones.\n\nTambién estrenamos imágenes oficiales: un nuevo fondo panorámico al atardecer para la portada (sin texto pegado), la isla oficial al atardecer en la sección El origen, el banner de Tienda Oficial en la tienda y el arte navideño en las novedades. Todo optimizado para que cargue rápido.",
-    category: "actualizacion",
+    category: "web",
     imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-hero-atardecer.jpeg`,
     imageSpoiler: false,
     isFeatured: true,
@@ -51,7 +63,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Revisamos el servidor en el host y la web se sincronizó: estado en vivo con ícono y MOTD, versión Purpur y mundos reales.",
     content:
       "Fuimos directo al panel del servidor y trajimos la verdad a la web: el servidor corre Purpur 1.21.11, en modo Survival difícil, con 100 huecos, y mundos spawn, principal y de minería.\n\nLa tarjeta de estado ahora muestra el ícono real del servidor, su MOTD y la versión con el software en vivo (se actualiza cada minuto). La portada, la guía y esta sección de novedades quedaron alineadas con los sistemas reales: misiones, empleos, habilidades, economía, equipos y crossplay Java + Bedrock.",
-    category: "actualizacion",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -65,7 +77,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Probamos los comandos en la consola del servidor: /vipgratis entrega Paladin por 15 días; /misiones no existe, usa /quests.",
     content:
       "Verificamos los comandos en el servidor real y corregimos la web. /vipgratis SÍ funciona: entrega el rango Paladin gratis por 15 días, y al terminar el plazo puedes volver a reclamarlo (antes la web decía Guardian, eso ya no va).\n\nY ojo: /misiones no existe. El comando real de misiones es /quests, donde ves tus misiones activas, categorías y objetivos. Actualizamos la portada, la guía y los anuncios con estos comandos correctos.",
-    category: "importante",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -79,7 +91,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Nueva versión de la web de LegadoMC: contenido actualizado, tienda al día y cuentas para comentar las novedades.",
     content:
       "Renovamos el sitio web de LegadoMC Network: textos actualizados, reglas claras y simples, tienda sincronizada con Tip4Serv y una sección de Novedades que por fin se puede comentar.\n\nEn esta versión (GitHub Pages) tu cuenta se guarda únicamente en este navegador: puedes registrarte, iniciar sesión, editar tu perfil y comentar novedades desde aquí. Las cuentas del servidor con base de datos llegarán con la versión completa. Mientras tanto, entra al reino, vota por LegadoMC para ganar Vote Key y XP, y únete al Discord oficial.",
-    category: "importante",
+    category: "web",
     imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-navidad.jpg`,
     imageSpoiler: false,
     isFeatured: false,
@@ -93,7 +105,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Entra desde PC, consola o móvil: LegadoMC acepta Java y Bedrock a la vez, con las mismas misiones, economía y equipos.",
     content:
       "Dato real del servidor: LegadoMC es crossplay. Los jugadores de Java y de Bedrock (consola y móvil) comparten el mismo mundo, las mismas misiones, la misma economía y los mismos equipos.\n\nSi vienes de Bedrock, entras con la dirección del servidor igual que en Java y tu progreso cuenta igual. Si vienes de Java, también ves a los jugadores de Bedrock dentro del reino.",
-    category: "actualizacion",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -107,7 +119,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "El servidor está en vivo y la tarjeta de estado se actualiza cada minuto con jugadores, versión e ícono del servidor.",
     content:
       "Estado real verificado en el host: LegadoMC Network está online corriendo Purpur 1.21.11 en modo Survival difícil, con capacidad para 100 jugadores.\n\nEn la portada y en la guía ves el estado en vivo (jugadores conectados, versión, MOTD e ícono) con actualización automática cada minuto. Entra, reclama tu Paladin gratis con /vipgratis y elige tu ruta.",
-    category: "importante",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -121,7 +133,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "El sitio se publica automáticamente desde GitHub Pages: cada cambio que subimos al repositorio se despliega solo.",
     content:
       "La web de LegadoMC ahora vive en GitHub Pages, publicada desde el repositorio Pagina-web-de-LegadoMC. Cada vez que subimos un cambio, el sitio se actualiza solo en minutos, sin servidores intermedios.\n\nEsta versión pública muestra todo el contenido del reino y permite cuentas locales en tu navegador para comentar. El panel del staff y las cuentas compartidas entre dispositivos llegarán con la versión completa del servidor web.",
-    category: "actualizacion",
+    category: "web",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -135,7 +147,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Los primeros pasos en LegadoMC: conéctate, escribe /vipgratis, abre /quests y registra tu cuenta web para comentar.",
     content:
       "Si llegas por primera vez (Java o Bedrock): entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar el rango Paladin gratis por 15 días, y usa /quests para ver tus misiones y objetivos.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
-    category: "actualizacion",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -149,7 +161,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "La tienda oficial estrenó rangos: desde Knight permanente por $4.99 hasta King. Revisa el catálogo y apoya al servidor en Tip4Serv.",
     content:
       "La tienda oficial de Tip4Serv se renovó: los rangos ahora son Knight, Lord, Paladin, Duke y King, en versión temporal de 30 días y permanente. El Knight permanente empieza en $4.99 y el King permanente está en $39.99.\n\nEl resto del catálogo sigue: dinero del juego, protecciones, comandos como /fly y /hat, y spawners para tus granjas. El pago y la entrega se completan de forma segura en Tip4Serv; verifica el importe final antes de pagar.",
-    category: "actualizacion",
+    category: "tienda",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
@@ -177,7 +189,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
       "Tres mundos reales: el spawn para empezar, el mundo principal en difícil para construir tu base y el mundo de minería para conseguir recursos.",
     content:
       "El servidor está organizado en mundos reales: apareces en el spawn, tu aventura principal ocurre en el mundo principal (playworld, Survival en difícil) y el mundo de minería (mining) guarda los recursos para quienes quieren buscarlos fuera del spawn.\n\nEn el mundo principal progresas con misiones, empleos (Jobs) y habilidades (AuraSkills), proteges tu terreno y juegas en equipo. Java y Bedrock juegan juntos en el mismo servidor: entra desde PC, consola o móvil.",
-    category: "actualizacion",
+    category: "servidor",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,

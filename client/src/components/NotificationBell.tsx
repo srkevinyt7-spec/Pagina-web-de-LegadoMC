@@ -50,7 +50,7 @@ export function NotificationBell() {
         {enabled && <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-[#f2a81d]" />}
       </button>
       {open && (
-        <div className="absolute right-0 top-12 w-[min(24rem,calc(100vw-2rem))] rounded-2xl border border-white/12 bg-[#172015] p-5 shadow-2xl shadow-black/40">
+        <div className="absolute right-0 top-12 w-[min(24rem,calc(100vw-2rem))] rounded-2xl border border-white/12 bg-[#241a09] p-5 shadow-2xl shadow-black/40">
           <div className="mb-4 flex items-start justify-between gap-3"><div><p className="font-display text-lg text-white">Novedades a tu manera</p><p className="mt-1 text-xs leading-5 text-white/60">Elige qué avisos quieres recibir. Puedes cambiarlos cuando quieras.</p></div><button onClick={() => setOpen(false)} className="text-white/45 hover:text-white"><X className="h-4 w-4" /></button></div>
           <div className="space-y-2.5">
             {([['important','Solo importantes'],['updates','Actualizaciones'],['events','Eventos'],['community','Comunidad']] as const).map(([key, label]) => <label key={key} className="flex cursor-pointer items-center justify-between rounded-xl border border-white/8 bg-white/[.03] px-3.5 py-3 text-sm text-white/85"><span>{label}</span><input type="checkbox" checked={preferences[key]} onChange={(event) => setPreferences({ ...preferences, [key]: event.target.checked })} className="h-4 w-4 accent-[#f5a524]" /></label>)}

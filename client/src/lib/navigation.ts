@@ -7,6 +7,7 @@ const publicNavigation = [
   { href: "/eventos", label: "Eventos" },
   { href: "/galeria", label: "Galería" },
   { href: "/normas", label: "Normas" },
+  { href: "/votar", label: "Votar" },
   { href: "/tienda", label: "Apoyar" },
 ] as const;
 

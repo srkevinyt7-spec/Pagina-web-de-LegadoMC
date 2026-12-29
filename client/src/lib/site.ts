@@ -55,15 +55,21 @@ export const discordRules = [
 ];
 
 export const categoryLabels = {
-  actualizacion: "Actualización",
-  evento: "Evento",
-  importante: "Aviso importante",
+  servidor: "Servidor",
+  web: "Sitio web",
+  tienda: "Tienda",
+  actualizacion: "Actualizaciones",
+  evento: "Eventos",
   comunidad: "Comunidad",
+  importante: "Avisos importantes",
 } as const;
 
 export const categoryStyles = {
+  servidor: "bg-orange-400/15 text-orange-200 ring-orange-300/25",
+  web: "bg-violet-400/15 text-violet-200 ring-violet-300/25",
+  tienda: "bg-[#ffd36b]/15 text-[#ffdf90] ring-[#ffd36b]/25",
   actualizacion: "bg-sky-400/15 text-sky-200 ring-sky-300/20",
-  evento: "bg-[#ffd36b]/15 text-[#ffdf90] ring-[#ffd36b]/25",
-  importante: "bg-orange-400/15 text-orange-200 ring-orange-300/25",
+  evento: "bg-rose-400/15 text-rose-200 ring-rose-300/25",
   comunidad: "bg-amber-400/15 text-amber-200 ring-amber-300/25",
+  importante: "bg-red-400/15 text-red-200 ring-red-300/25",
 } as const;
