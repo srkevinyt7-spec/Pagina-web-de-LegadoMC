@@ -12,7 +12,7 @@ export default function SiteFooter() {
       <div className="container grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr]">
         <div>
           <div className="flex items-center gap-2 text-white"><span className="grid h-9 w-9 place-items-center rounded-lg bg-[#f5a524] text-[#1a210f]"><Swords className="h-4 w-4" /></span><span className="font-display text-xl">Legado<span className="text-[#ffd36b]">MC</span></span></div>
-          <p className="mt-4 max-w-sm text-sm leading-6">Un mundo de Minecraft en crecimiento, construido paso a paso por su comunidad.</p>
+          <p className="mt-4 max-w-sm text-sm leading-6">Survival en difícil (Purpur 1.21.11) para Java y Bedrock, construido paso a paso por su comunidad.</p>
           <button onClick={copyServerIp} className="mt-5 font-mono text-sm text-[#ffd36b] underline decoration-[#ffd36b]/30 underline-offset-4">{SERVER_IP}</button>
         </div>
         <div><p className="text-sm font-bold uppercase tracking-[.15em] text-white/45">Explora</p><div className="mt-4 flex flex-col gap-2.5 text-sm"><Link href="/novedades" className="hover:text-[#ffd36b]">Novedades</Link><Link href="/eventos" className="hover:text-[#ffd36b]">Eventos</Link><Link href="/guia" className="hover:text-[#ffd36b]">Guía</Link><Link href="/normas" className="hover:text-[#ffd36b]">Normas</Link><Link href="/#como-jugar" className="hover:text-[#ffd36b]">Cómo jugar</Link></div></div>

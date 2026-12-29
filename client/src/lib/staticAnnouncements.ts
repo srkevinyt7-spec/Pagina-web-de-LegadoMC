@@ -36,7 +36,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     excerpt:
       "Los primeros pasos en LegadoMC: conéctate, escribe /vipgratis, mira tus misiones y registra tu cuenta web para comentar.",
     content:
-      "Si llegas por primera vez: entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar tu rango Guardian de bienvenida, y usa /misiones para ver tus primeros objetivos de mobs, pesca, cultivo y minería.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
+      "Si llegas por primera vez (Java o Bedrock): entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar tu rango Guardian de bienvenida, y usa /misiones para ver tus primeros objetivos de mobs, pesca, cultivo y minería.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
     category: "actualizacion",
     imageUrl: null,
     imageSpoiler: false,
@@ -74,11 +74,11 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
     id: -5,
     slug: "mina-segura-y-mina-pvp",
-    title: "Mina segura y Mina PvP: dos formas de progresar",
+    title: "Spawn, mundo principal y minería: así está organizado el servidor",
     excerpt:
-      "Progresa con calma en la mina segura o arriesga todo a cambio de mejores recompensas en la mina PvP. Tú eliges el ritmo.",
+      "Tres mundos reales: el spawn para empezar, el mundo principal en difícil para construir tu base y el mundo de minería para conseguir recursos.",
     content:
-      "En LegadoMC no hay una única forma de avanzar. La mina segura es el sitio para empezar, conseguir recursos y entender el ritmo del servidor sin combate entre jugadores.\n\nLa Mina PvP guarda vetas de mayor valor para quienes aceptan que el peligro también forma parte de la recompensa. Y si lo tuyo es el combate voluntario, el Warp PvP es el espacio para demostrar tu habilidad frente a otros jugadores.",
+      "El servidor está organizado en mundos reales: apareces en el spawn, tu aventura principal ocurre en el mundo principal (playworld, Survival en difícil) y el mundo de minería (mining) guarda los recursos para quienes quieren buscarlos fuera del spawn.\n\nEn el mundo principal progresas con misiones, empleos (Jobs) y habilidades (AuraSkills), proteges tu terreno y juegas en equipo. Java y Bedrock juegan juntos en el mismo servidor: entra desde PC, consola o móvil.",
     category: "actualizacion",
     imageUrl: null,
     imageSpoiler: false,

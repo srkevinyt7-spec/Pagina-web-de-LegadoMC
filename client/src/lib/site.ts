@@ -5,10 +5,10 @@ export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-aventura_
 export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla_1d327a93.jpeg`;
 
 export const missionPaths = [
-  { title: "Misiones de mobs", text: "Enfrenta criaturas y cumple metas de combate a tu propio ritmo." },
-  { title: "Pesca y cultivo", text: "Encuentra un progreso más tranquilo entre cañas, semillas y paciencia." },
-  { title: "Minería", text: "Reúne recursos en la mina segura o arriesga más en la mina PvP." },
-  { title: "Actividad y rangos", text: "Recibe recompensas por tus horas dentro del reino y tus avances." },
+  { title: "Misiones y diarias", text: "Quests y misiones diarias con recompensas por avanzar a tu ritmo." },
+  { title: "Empleos y habilidades", text: "Trabaja con Jobs y sube tus habilidades con AuraSkills en varias especialidades." },
+  { title: "Economía y subastas", text: "CoinsEngine mueve la economía: gana monedas y vende en subastas de jugadores." },
+  { title: "Equipos y comunidad", text: "Forma equipos, usa warps de jugadores y comparte en el Discord oficial." },
 ];
 
 export const ruleGroups = [
