@@ -1,5 +1,6 @@
 export const SERVER_IP = "ext3.bytte.cloud:8742";
 export const DISCORD_URL = "https://discord.gg/D4Ah4prfxN";
+export const X_URL = "https://x.com/LegadoMCNetwork";
 export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-aventura_143642f5.jpeg`;
 export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla_1d327a93.jpeg`;
 
@@ -13,49 +14,44 @@ export const missionPaths = [
 export const ruleGroups = [
   {
     title: "Juega limpio",
-    body: "No uses hacks, autoclickers, modificaciones de ventaja ni métodos para alterar el juego de forma injusta.",
+    body: "Nada de hacks ni ventajas injustas. Lo que ganes, gánalo jugando.",
   },
   {
     title: "Respeta a la comunidad",
-    body: "No acoses, insultes, discrimines ni compartas información privada. El respeto es parte de construir un buen reino.",
+    body: "Sin insultos ni acoso. El respeto también es parte del juego.",
   },
   {
     title: "Cuida las zonas",
-    body: "Respeta las protecciones, construcciones y espacios de otros jugadores. El PvP solo pertenece a las áreas señaladas.",
+    body: "Respeta construcciones y protecciones ajenas. PvP solo donde está permitido.",
   },
   {
-    title: "Consulta al staff",
-    body: "Si algo sale mal o tienes dudas, utiliza el Discord oficial. El equipo revisará cada caso de forma responsable.",
+    title: "Habla con el staff",
+    body: "Dudas o problemas: usa el Discord oficial y deja que el equipo revise tu caso.",
   },
 ];
 
 export const minecraftRules = [
-  { title: "Respeto hacia todos", body: "Prohibido insultar, acosar o discriminar a jugadores o staff." },
-  { title: "Sin spam ni flood", body: "No repitas mensajes, uses mayúsculas excesivas ni publicidad no autorizada." },
-  { title: "Lenguaje apropiado", body: "Nada de lenguaje ofensivo, vulgar o de odio." },
-  { title: "Prohibido hacks o trampas", body: "Nada de x-ray, fly, speed, autoclicker o clientes no permitidos. Solo Labymod, Optifine o Badlion." },
-  { title: "Nada de griefear ni explotar bugs", body: "Prohibido destruir lo ajeno, duplicar o abusar de fallos del servidor. Reporta bugs al staff." },
-  { title: "PvP con consentimiento", body: "Solo en zonas habilitadas o con mutuo acuerdo. Nada de atacar AFK, en construcción o con tpakill." },
-  { title: "Respetar zonas protegidas", body: "No construyas ni rompas en spawn o zonas marcadas como protegidas." },
-  { title: "Granjas y rendimiento", body: "Permitidas mientras no generen lag. Si lo hacen, se reducen o eliminan." },
-  { title: "Sin multicuenta", body: "Una sola cuenta por jugador. Prohibido usar alts para evadir sanciones." },
-  { title: "Estafas y robos", body: "Prohibido estafar en intercambios o ventas entre jugadores." },
-  { title: "Conductas graves", body: "DDoS, doxing, links maliciosos o máquinas de lag implican ban inmediato." },
-  { title: "Nada de hacerse pasar por staff", body: "Si no tienes el rol, no des órdenes ni finjas ser mod. Reporta por ticket." },
-  { title: "Normas oficiales de Minecraft", body: "También aplican los Términos de Uso de Minecraft." },
-  { title: "Seguí al staff", body: "Sus decisiones son finales. Las apelaciones se realizan por canales oficiales, con respeto." },
+  { title: "Respeta a todos", body: "Prohibido insultar, acosar, discriminar o burlarse de otros jugadores o del staff." },
+  { title: "Nada de trampas", body: "Sin hacks, x-ray, fly, speed, autoclickers ni clientes que den ventaja. Solo mods visuales permitidos (Labymod, Optifine, Badlion)." },
+  { title: "No destruyas lo ajeno", body: "Prohibido griefear, robar construcciones y explotar bugs. Si encuentras un fallo, repórtalo al staff." },
+  { title: "PvP con reglas", body: "Solo en zonas habilitadas o con acuerdo entre jugadores. Nada de atacar AFK, en construcción o con tpakill." },
+  { title: "Respeta las zonas protegidas", body: "No construyas ni rompas en el spawn ni en terrenos protegidos de otros jugadores." },
+  { title: "Una cuenta por jugador", body: "Prohibido usar multicuentas para evadir sanciones o acumular ventajas." },
+  { title: "Sin estafas ni robos", body: "Prohibido estafar en intercambios, ventas o servicios entre jugadores." },
+  { title: "Granjas con rendimiento", body: "Granjas y máquinas permitidas mientras no generen lag. Si lo hacen, el staff puede reducirlas o eliminarlas." },
+  { title: "No te hagas pasar por staff", body: "Si no tienes el rol, no des órdenes ni finjas ser moderador. Reporta por los canales oficiales." },
+  { title: "Chat limpio", body: "Nada de spam, flood, publicidad no autorizada ni lenguaje ofensivo o de odio." },
 ];
 
 export const discordRules = [
-  { title: "Respeto ante todo", body: "Tratá a todos con educación. Se prohíben insultos, burlas y discriminación por género, raza, religión u orientación sexual." },
-  { title: "Sin spam o flood", body: "No repitas mensajes ni inundes los canales. Evitá mandar muchos mensajes cortos seguidos que podrían enviarse en uno solo." },
-  { title: "Sin publicidad no autorizada", body: "Queda prohibido compartir links de otros servidores, productos o redes sociales sin aprobación del staff de LegadoMC." },
-  { title: "Usá cada canal para su propósito", body: "Publicá en el canal correspondiente. Los mensajes fuera de lugar serán eliminados o movidos sin previo aviso." },
-  { title: "Contenido apropiado para todas las edades", body: "No se permite contenido NSFW, gore, violento o perturbador." },
-  { title: "Prohibido compartir información personal ajena", body: "El doxing o difusión de datos privados de otros usuarios resulta en ban permanente e inmediato." },
-  { title: "Comportamiento en canales de voz", body: "Evitá ruidos molestos, música sin permiso o micrófono con mucho ruido de fondo. El earape está prohibido." },
-  { title: "Sin suplantación de identidad", body: "Está prohibido hacerse pasar por otro miembro, streamer, staff de LegadoMC o cualquier persona real mediante el uso de avatar." },
-  { title: "Seguí las indicaciones del staff", body: "Los moderadores tienen la última palabra. Podés apelar decisiones de forma respetuosa por mensaje privado." },
+  { title: "Respeto ante todo", body: "Trata a todos con educación. Insultos, burlas y discriminación están prohibidos." },
+  { title: "Sin spam ni flood", body: "No repitas mensajes ni inundas los canales. Junta tus ideas en un solo mensaje cuando puedas." },
+  { title: "Nada de publicidad sin permiso", body: "Links de otros servidores, productos o redes solo con aprobación del staff." },
+  { title: "Cada tema en su canal", body: "Publica en el canal que corresponde. Los mensajes fuera de lugar pueden moverse o borrarse." },
+  { title: "Contenido para todos", body: "Nada de NSFW, gore, violencia gráfica ni contenido perturbador." },
+  { title: "Privacidad primero", body: "No compartas información personal tuya ni de otros. El doxing lleva ban permanente." },
+  { title: "Voz con respeto", body: "Sin ruidos, gritos ni earrape en los canales de voz. Cuida el oído de los demás." },
+  { title: "Sin suplantaciones", body: "Nada de hacerse pasar por otro miembro o por el staff. Dudas y apelaciones, por ticket o DM oficial." },
 ];
 
 export const categoryLabels = {

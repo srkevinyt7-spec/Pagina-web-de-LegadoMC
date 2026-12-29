@@ -1,6 +1,7 @@
 import { startLogin } from "@/const";
 import { trpc } from "@/lib/trpc";
 import { API_ENABLED, STATIC_MODE } from "@/lib/staticMode";
+import { logoutLocalAccount, useLocalUser } from "@/lib/localAuth";
 import { TRPCClientError } from "@trpc/client";
 import { useCallback, useEffect, useMemo } from "react";
 
@@ -16,6 +17,7 @@ export function useAuth(options?: UseAuthOptions) {
   // desync it from an in-flight login's `state`.
   const { redirectOnUnauthenticated = false, redirectPath } = options ?? {};
   const utils = trpc.useUtils();
+  const localUser = useLocalUser();
 
   const meQuery = trpc.auth.me.useQuery(undefined, {
     enabled: API_ENABLED,
@@ -29,6 +31,7 @@ export function useAuth(options?: UseAuthOptions) {
   });
 
   const logout = useCallback(async () => {
+    if (STATIC_MODE) { logoutLocalAccount(); return; }
     try {
       await logoutMutation.mutateAsync();
     } catch (error: unknown) {
@@ -52,6 +55,7 @@ export function useAuth(options?: UseAuthOptions) {
   }, [logoutMutation, utils]);
 
   const state = useMemo(() => {
+    if (STATIC_MODE) return { user: localUser, loading: false, error: null, isAuthenticated: Boolean(localUser) };
     localStorage.setItem(
       "legado-runtime-user-info",
       JSON.stringify(meQuery.data)
@@ -68,6 +72,7 @@ export function useAuth(options?: UseAuthOptions) {
     meQuery.isLoading,
     logoutMutation.error,
     logoutMutation.isPending,
+    localUser,
   ]);
 
   useEffect(() => {
@@ -93,7 +98,7 @@ export function useAuth(options?: UseAuthOptions) {
 
   return {
     ...state,
-    refresh: () => meQuery.refetch(),
+    refresh: () => (STATIC_MODE ? Promise.resolve() : meQuery.refetch()),
     logout,
   };
 }

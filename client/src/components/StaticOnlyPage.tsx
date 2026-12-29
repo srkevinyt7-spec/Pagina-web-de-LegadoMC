@@ -15,11 +15,9 @@ export default function StaticOnlyPage() {
         <section className="container py-16 sm:py-20">
           <div className="mx-auto max-w-xl rounded-3xl border border-dashed border-white/20 bg-white/[.035] px-8 py-14 text-center">
             <ServerOff className="mx-auto h-9 w-9 text-[#ffd36b]" />
-            <h1 className="mt-5 font-display text-3xl">Esta sección va en la versión completa</h1>
+            <h1 className="mt-5 font-display text-3xl">El panel del staff va en la versión completa</h1>
             <p className="mt-3 text-sm leading-6 text-white/60">
-              Esta página se publica en GitHub Pages, que solo muestra el contenido público del
-              sitio: no puede guardar cuentas, comentarios ni datos del servidor. Todo lo demás
-              (novedades, guía, eventos, normas y tienda) funciona con normalidad.
+              Las cuentas personales ya funcionan en esta versión de GitHub Pages (se guardan en tu navegador y sirven para comentar), pero la administración del staff necesita el servidor real con base de datos por seguridad.
             </p>
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
               <Link

@@ -9,6 +9,8 @@ const steps = [
   { number: "02", title: "Reclama Guardian", text: "Escribe /vipgratis para recibir el rango de bienvenida y su kit inicial. Es el primer empujón para comenzar.", icon: ShieldCheck },
   { number: "03", title: "Mira tus misiones", text: "Usa /misiones para revisar objetivos de mobs, pesca, minería, cultivo y otras formas de conseguir recompensas.", icon: BookOpenCheck },
   { number: "04", title: "Elige tu riesgo", text: "La mina segura sirve para progresar tranquilo. La mina PvP ofrece recursos más potentes, pero otros jugadores pueden enfrentarte.", icon: Pickaxe },
+  { number: "05", title: "Crea tu cuenta web", text: "En el menú entra a Cuenta y regístrate: tu perfil se guarda en este navegador y te permite comentar las novedades.", icon: ShieldCheck },
+  { number: "06", title: "Vota por LegadoMC", text: "Usa /votar dentro del servidor para apoyar a LegadoMC en las listas y ganar Vote Key y XP extra cada día.", icon: BookOpenCheck },
 ];
 
 export default function Guide() {

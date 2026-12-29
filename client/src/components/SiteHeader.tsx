@@ -5,7 +5,8 @@ import { Link, useLocation } from "wouter";
 import { toast } from "sonner";
 import { NotificationBell } from "./NotificationBell";
 import { trpc } from "@/lib/trpc";
-import { API_ENABLED } from "@/lib/staticMode";
+import { API_ENABLED, STATIC_MODE } from "@/lib/staticMode";
+import { useLocalUser } from "@/lib/localAuth";
 import { primaryNavigation } from "@/lib/navigation";
 
 export function copyServerIp() {
@@ -18,9 +19,11 @@ export function copyServerIp() {
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [location] = useLocation();
+  const localUser = useLocalUser();
   const account = trpc.auth.me.useQuery(undefined, { enabled: API_ENABLED });
-  const accountHref = account.data ? "/mi-cuenta" as const : "/cuenta" as const;
-  const navigation = primaryNavigation(account.data, accountHref);
+  const effectiveUser = STATIC_MODE ? localUser : account.data;
+  const accountHref = effectiveUser ? "/mi-cuenta" as const : "/cuenta" as const;
+  const navigation = primaryNavigation(effectiveUser, accountHref);
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#11190f]/80 backdrop-blur-xl">

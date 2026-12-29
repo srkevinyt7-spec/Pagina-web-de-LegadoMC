@@ -18,86 +18,86 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
     id: -1,
     slug: "sitio-web-oficial",
-    title: "LegadoMC ya tiene su sitio web oficial",
+    title: "El sitio se renovó: crea tu cuenta y participa",
     excerpt:
-      "Te damos la bienvenida a la nueva casa del reino: novedades, guia de inicio, eventos, normas y tienda oficial en un solo lugar.",
+      "Nueva versión de la web de LegadoMC: contenido actualizado, tienda al día y cuentas para comentar las novedades.",
     content:
-      "Ya esta disponible el sitio web oficial de LegadoMC Network. Desde aqui podras enterarte de las actualizaciones y eventos del reino, revisar las normas, consultar la guia de inicio y visitar la tienda oficial.\n\nTodo lo que se publique en el apartado de Novedades lo prepara el staff del servidor. Si eres nuevo, empieza por la Guia: explica como entrar al reino, reclamar tu rango Guardian de bienvenida y elegir tu primera ruta de progreso.",
+      "Renovamos el sitio web de LegadoMC Network: textos actualizados, reglas claras y simples, tienda sincronizada con Tip4Serv y una sección de Novedades que por fin se puede comentar.\n\nEn esta versión (GitHub Pages) tu cuenta se guarda únicamente en este navegador: puedes registrarte, iniciar sesión, editar tu perfil y comentar novedades desde aquí. Las cuentas del servidor con base de datos llegarán con la versión completa. Mientras tanto, entra al reino, vota por LegadoMC para ganar Vote Key y XP, y únete al Discord oficial.",
     category: "importante",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: true,
-    publishedAt: "2026-12-20T12:00:00.000Z",
+    publishedAt: "2026-12-28T12:00:00.000Z",
   },
   {
     id: -2,
-    slug: "mina-segura-y-mina-pvp",
-    title: "Mina segura y Mina PvP: dos formas de progresar",
+    slug: "guia-de-inicio",
+    title: "Empieza bien: entra, reclama Guardian y crea tu cuenta",
     excerpt:
-      "Progresa con calma en la mina segura o arriesga todo a cambio de mejores recompensas en la mina PvP. Tu eliges el ritmo.",
+      "Los primeros pasos en LegadoMC: conéctate, escribe /vipgratis, mira tus misiones y registra tu cuenta web para comentar.",
     content:
-      "En LegadoMC no hay una unica forma de avanzar. La mina segura es el sitio para empezar, conseguir recursos y entender el ritmo del servidor sin combate entre jugadores.\n\nLa Mina PvP guarda vetas de mayor valor para quienes aceptan que el peligro tambien forma parte de la recompensa. Y si lo tuyo es el combate voluntario, el Warp PvP es el espacio para demostrar tu habilidad frente a otros jugadores.",
+      "Si llegas por primera vez: entra al servidor y aparecerás en el spawn. Escribe /vipgratis en el chat para reclamar tu rango Guardian de bienvenida, y usa /misiones para ver tus primeros objetivos de mobs, pesca, cultivo y minería.\n\nDespués crea tu cuenta en esta web desde el menú “Cuenta”: te servirá para comentar las novedades y dar Me gusta mientras se publica la versión completa. Y no olvides votar por LegadoMC en las listas de servidores: cada voto suma Vote Key y XP.",
     category: "actualizacion",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
-    publishedAt: "2026-12-18T12:00:00.000Z",
+    publishedAt: "2026-12-27T12:00:00.000Z",
   },
   {
     id: -3,
-    slug: "eventos-en-discord",
-    title: "Los eventos se anuncian en Discord y en la web",
+    slug: "tienda-actualizada",
+    title: "Tienda actualizada: rangos Knight, Lord, Paladin, Duke y King",
     excerpt:
-      "Cuando el staff confirma una actividad, el anuncio aparece en Discord y queda publicado aqui con su categoria de Evento.",
+      "La tienda oficial estrenó rangos: desde Knight permanente por $4.99 hasta King. Revisa el catálogo y apoya al servidor en Tip4Serv.",
     content:
-      "La agenda del reino se alimenta de anuncios reales: nada de fechas inventadas. Cuando el staff confirma un evento, lo publica en Discord y tambien queda registrado en la seccion de Eventos de este sitio.\n\nSi no quieres perderte ninguna actividad, unete al Discord oficial y revisa el canal de anuncios. Tambien puedes volver a esta pagina de vez en cuando para ver que se prepara.",
-    category: "evento",
-    imageUrl: null,
-    imageSpoiler: false,
-    isFeatured: false,
-    publishedAt: "2026-12-15T12:00:00.000Z",
-  },
-  {
-    id: -4,
-    slug: "guia-de-inicio",
-    title: "Guia de inicio: entra al reino y reclama Guardian",
-    excerpt:
-      "Conectate al servidor, escribe /vipgratis para recibir tu rango de bienvenida y usa /misiones para ver tus primeros objetivos.",
-    content:
-      "Si llegas por primera vez, sigue estos pasos: conectate al servidor y apareceras en el spawn. Luego escribe /vipgratis en el chat para reclamar el rango Guardian, tu recompensa de bienvenida.\n\nDespues usa /misiones para ver objetivos de varias categorias: mobs, pesca, cultivo, mineria y mas. La Guia de inicio de este sitio explica cada paso con calma para que no te pierdas nada.",
+      "La tienda oficial de Tip4Serv se renovó: los rangos ahora son Knight, Lord, Paladin, Duke y King, en versión temporal de 30 días y permanente. El Knight permanente empieza en $4.99 y el King permanente está en $39.99.\n\nEl resto del catálogo sigue: dinero del juego, protecciones, comandos como /fly y /hat, y spawners para tus granjas. El pago y la entrega se completan de forma segura en Tip4Serv; verifica el importe final antes de pagar.",
     category: "actualizacion",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
-    publishedAt: "2026-12-12T12:00:00.000Z",
+    publishedAt: "2026-12-26T12:00:00.000Z",
   },
   {
-    id: -5,
-    slug: "comunidad-en-discord",
-    title: "La comunidad tambien vive en Discord",
-    excerpt:
-      "El reino no termina en el servidor: en el Discord oficial compartes con la comunidad, resuelves dudas y te enteras de los avisos.",
-    content:
-      "LegadoMC es una aventura para jugar acompañado. En el Discord oficial puedes hablar con otros jugadores, enterarte de los avisos del staff y pedir ayuda cuando la necesites.\n\nRecuerda que en Discord tambien aplican las normas de la comunidad: respeto ante todo, nada de spam y cada mensaje en su canal. El enlace de invitacion esta en el menu de este sitio.",
-    category: "comunidad",
-    imageUrl: null,
-    imageSpoiler: false,
-    isFeatured: false,
-    publishedAt: "2026-12-10T12:00:00.000Z",
-  },
-  {
-    id: -6,
+    id: -4,
     slug: "normas-actualizadas",
-    title: "Normas del reino: repaso rapido",
+    title: "Normas claras y simples (actualización importante)",
     excerpt:
-      "Juega limpio, respeta a la comunidad y cuida las zonas de otros. El PvP solo pertenece a las areas señaladas.",
+      "Repasamos las normas de Minecraft y Discord: cortas, directas y sin letra pequeña. Léelas antes de tu próxima sesión.",
     content:
-      "Un buen reino se construye entre todos. Las reglas esenciales son simples: nada de hacks o ventajas injustas, respeto hacia otros jugadores y staff, y cuidado con las construcciones y zonas protegidas.\n\nEl PvP solo esta permitido en las zonas habilitadas o con acuerdo entre jugadores. La lista completa y detallada esta en la seccion de Normas de este sitio; vale la pena leerla antes de tu primera sesion.",
+      "Actualizamos la página de Normas: ahora son cortas y directas. En el servidor: nada de trampas, respeta construcciones y zonas protegidas, PvP solo donde está permitido, una cuenta por jugador y cero estafas.\n\nEn Discord: respeto ante todo, sin spam, nada de publicidad sin permiso y cero contenido NSFW o datos personales ajenos. La lista completa está en la sección Normas de este sitio.",
     category: "importante",
     imageUrl: null,
     imageSpoiler: false,
     isFeatured: false,
-    publishedAt: "2026-12-08T12:00:00.000Z",
+    publishedAt: "2026-12-24T12:00:00.000Z",
+  },
+  {
+    id: -5,
+    slug: "mina-segura-y-mina-pvp",
+    title: "Mina segura y Mina PvP: dos formas de progresar",
+    excerpt:
+      "Progresa con calma en la mina segura o arriesga todo a cambio de mejores recompensas en la mina PvP. Tú eliges el ritmo.",
+    content:
+      "En LegadoMC no hay una única forma de avanzar. La mina segura es el sitio para empezar, conseguir recursos y entender el ritmo del servidor sin combate entre jugadores.\n\nLa Mina PvP guarda vetas de mayor valor para quienes aceptan que el peligro también forma parte de la recompensa. Y si lo tuyo es el combate voluntario, el Warp PvP es el espacio para demostrar tu habilidad frente a otros jugadores.",
+    category: "actualizacion",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-20T12:00:00.000Z",
+  },
+  {
+    id: -6,
+    slug: "eventos-en-discord",
+    title: "Los eventos se confirman en Discord y se ven aquí",
+    excerpt:
+      "Cuando el staff confirma una actividad, el anuncio aparece en Discord y queda publicado en Eventos con todos los detalles.",
+    content:
+      "Nada de fechas inventadas: la agenda del reino se alimenta de anuncios reales. Cuando el staff confirma un evento, lo publica en Discord y también queda registrado en la sección de Eventos de este sitio.\n\nSi no quieres perderte ninguna actividad, únete al Discord oficial y sigue también la cuenta de X (@LegadoMCNetwork). Y cuando haya una novedad publicada, entra con tu cuenta web y deja tu comentario.",
+    category: "evento",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-18T12:00:00.000Z",
   },
 ];
 
