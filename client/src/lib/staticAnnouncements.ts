@@ -17,6 +17,62 @@ export type StaticAnnouncement = {
 export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
     id: -1,
+    slug: "tema-amarillo-e-imagenes-nuevas",
+    title: "Tema amarillo e imágenes nuevas en el sitio",
+    excerpt:
+      "La web cambió de verde a dorado y estrenó imágenes: nuevo fondo al atardecer, isla oficial y banner de la tienda.",
+    content:
+      "Renovamos la imagen del sitio: el tema verde se fue y ahora todo es ámbar y dorado, desde los fondos hasta los botones.\n\nTambién estrenamos imágenes oficiales: un nuevo fondo panorámico al atardecer para la portada (sin texto pegado), la isla oficial al atardecer en la sección El origen, el banner de Tienda Oficial en la tienda y el arte navideño en las novedades. Todo optimizado para que cargue rápido.",
+    category: "actualizacion",
+    imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-hero-atardecer.jpeg`,
+    imageSpoiler: false,
+    isFeatured: true,
+    publishedAt: "2026-12-29T20:00:00.000Z",
+  },
+  {
+    id: -2,
+    slug: "origen-de-sr-kevinyt",
+    title: "El origen, contado por Sr_KevinYT",
+    excerpt:
+      "Reescribimos la historia del servidor en primera persona, con los mundos y sistemas reales de hoy: sin zonas inventadas.",
+    content:
+      "Soy Sr_KevinYT, fundador de LegadoMC Network. Reescribí la sección El origen de la web contando cómo nació este proyecto y cómo es hoy de verdad.\n\nEl servidor tiene tres mundos reales: el spawn para empezar, el mundo principal (Survival en difícil) para tu base y el mundo de minería para conseguir recursos. No hay mundos PvP separados: el mundo de minería es para minar y progresar. Avanzas con misiones (/quests), empleos y habilidades, economía con subastas, protecciones y equipos — y Java y Bedrock juegan juntos en el mismo mundo.",
+    category: "comunidad",
+    imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-isla-atardecer.jpeg`,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T19:00:00.000Z",
+  },
+  {
+    id: -3,
+    slug: "datos-reales-servidor-en-la-web",
+    title: "La web ahora muestra los datos reales del servidor",
+    excerpt:
+      "Revisamos el servidor en el host y la web se sincronizó: estado en vivo con ícono y MOTD, versión Purpur y mundos reales.",
+    content:
+      "Fuimos directo al panel del servidor y trajimos la verdad a la web: el servidor corre Purpur 1.21.11, en modo Survival difícil, con 100 huecos, y mundos spawn, principal y de minería.\n\nLa tarjeta de estado ahora muestra el ícono real del servidor, su MOTD y la versión con el software en vivo (se actualiza cada minuto). La portada, la guía y esta sección de novedades quedaron alineadas con los sistemas reales: misiones, empleos, habilidades, economía, equipos y crossplay Java + Bedrock.",
+    category: "actualizacion",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T18:00:00.000Z",
+  },
+  {
+    id: -4,
+    slug: "comandos-reales-vipgratis-y-quests",
+    title: "Comandos verificados: /vipgratis da Paladin y el real es /quests",
+    excerpt:
+      "Probamos los comandos en la consola del servidor: /vipgratis entrega Paladin por 15 días; /misiones no existe, usa /quests.",
+    content:
+      "Verificamos los comandos en el servidor real y corregimos la web. /vipgratis SÍ funciona: entrega el rango Paladin gratis por 15 días, y al terminar el plazo puedes volver a reclamarlo (antes la web decía Guardian, eso ya no va).\n\nY ojo: /misiones no existe. El comando real de misiones es /quests, donde ves tus misiones activas, categorías y objetivos. Actualizamos la portada, la guía y los anuncios con estos comandos correctos.",
+    category: "importante",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T17:00:00.000Z",
+  },
+  {
+    id: -5,
     slug: "sitio-web-oficial",
     title: "El sitio se renovó: crea tu cuenta y participa",
     excerpt:
@@ -26,11 +82,53 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     category: "importante",
     imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-navidad.jpg`,
     imageSpoiler: false,
-    isFeatured: true,
-    publishedAt: "2026-12-28T12:00:00.000Z",
+    isFeatured: false,
+    publishedAt: "2026-12-29T16:00:00.000Z",
   },
   {
-    id: -2,
+    id: -6,
+    slug: "crossplay-java-bedrock",
+    title: "Java y Bedrock juntos en el mismo servidor",
+    excerpt:
+      "Entra desde PC, consola o móvil: LegadoMC acepta Java y Bedrock a la vez, con las mismas misiones, economía y equipos.",
+    content:
+      "Dato real del servidor: LegadoMC es crossplay. Los jugadores de Java y de Bedrock (consola y móvil) comparten el mismo mundo, las mismas misiones, la misma economía y los mismos equipos.\n\nSi vienes de Bedrock, entras con la dirección del servidor igual que en Java y tu progreso cuenta igual. Si vienes de Java, también ves a los jugadores de Bedrock dentro del reino.",
+    category: "actualizacion",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T15:00:00.000Z",
+  },
+  {
+    id: -7,
+    slug: "servidor-online-purpur-12111",
+    title: "Servidor online: Purpur 1.21.11, Survival difícil, 100 huecos",
+    excerpt:
+      "El servidor está en vivo y la tarjeta de estado se actualiza cada minuto con jugadores, versión e ícono del servidor.",
+    content:
+      "Estado real verificado en el host: LegadoMC Network está online corriendo Purpur 1.21.11 en modo Survival difícil, con capacidad para 100 jugadores.\n\nEn la portada y en la guía ves el estado en vivo (jugadores conectados, versión, MOTD e ícono) con actualización automática cada minuto. Entra, reclama tu Paladin gratis con /vipgratis y elige tu ruta.",
+    category: "importante",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T14:00:00.000Z",
+  },
+  {
+    id: -8,
+    slug: "web-en-github-pages",
+    title: "La web vive en GitHub Pages, abierta las 24 horas",
+    excerpt:
+      "El sitio se publica automáticamente desde GitHub Pages: cada cambio que subimos al repositorio se despliega solo.",
+    content:
+      "La web de LegadoMC ahora vive en GitHub Pages, publicada desde el repositorio Pagina-web-de-LegadoMC. Cada vez que subimos un cambio, el sitio se actualiza solo en minutos, sin servidores intermedios.\n\nEsta versión pública muestra todo el contenido del reino y permite cuentas locales en tu navegador para comentar. El panel del staff y las cuentas compartidas entre dispositivos llegarán con la versión completa del servidor web.",
+    category: "actualizacion",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-29T13:00:00.000Z",
+  },
+  {
+    id: -9,
     slug: "guia-de-inicio",
     title: "Empieza bien: entra, reclama Paladin gratis y crea tu cuenta",
     excerpt:
@@ -44,7 +142,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     publishedAt: "2026-12-27T12:00:00.000Z",
   },
   {
-    id: -3,
+    id: -10,
     slug: "tienda-actualizada",
     title: "Tienda actualizada: rangos Knight, Lord, Paladin, Duke y King",
     excerpt:
@@ -58,13 +156,13 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     publishedAt: "2026-12-26T12:00:00.000Z",
   },
   {
-    id: -4,
+    id: -11,
     slug: "normas-actualizadas",
     title: "Normas claras y simples (actualización importante)",
     excerpt:
       "Repasamos las normas de Minecraft y Discord: cortas, directas y sin letra pequeña. Léelas antes de tu próxima sesión.",
     content:
-      "Actualizamos la página de Normas: ahora son cortas y directas. En el servidor: nada de trampas, respeta construcciones y zonas protegidas, PvP solo donde está permitido, una cuenta por jugador y cero estafas.\n\nEn Discord: respeto ante todo, sin spam, nada de publicidad sin permiso y cero contenido NSFW o datos personales ajenos. La lista completa está en la sección Normas de este sitio.",
+      "Actualizamos la página de Normas: ahora son cortas y directas. En el servidor: nada de trampas, respeta construcciones y zonas protegidas, una cuenta por jugador y cero estafas.\n\nEn Discord: respeto ante todo, sin spam, nada de publicidad sin permiso y cero contenido NSFW o datos personales ajenos. La lista completa está en la sección Normas de este sitio.",
     category: "importante",
     imageUrl: null,
     imageSpoiler: false,
@@ -72,8 +170,8 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     publishedAt: "2026-12-24T12:00:00.000Z",
   },
   {
-    id: -5,
-    slug: "mina-segura-y-mina-pvp",
+    id: -12,
+    slug: "mundos-del-servidor",
     title: "Spawn, mundo principal y minería: así está organizado el servidor",
     excerpt:
       "Tres mundos reales: el spawn para empezar, el mundo principal en difícil para construir tu base y el mundo de minería para conseguir recursos.",
@@ -86,7 +184,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     publishedAt: "2026-12-20T12:00:00.000Z",
   },
   {
-    id: -6,
+    id: -13,
     slug: "eventos-en-discord",
     title: "Los eventos se confirman en Discord y se ven aquí",
     excerpt:
