@@ -26,7 +26,7 @@ export default function SiteHeader() {
   const navigation = primaryNavigation(effectiveUser, accountHref);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#11190f]/80 backdrop-blur-xl">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#1a1407]/80 backdrop-blur-xl">
       <div className="container flex h-18 items-center justify-between gap-4 py-3">
         <Link href="/" className="group flex items-center gap-2.5" onClick={() => setOpen(false)}>
           <span className="grid h-10 w-10 place-items-center rounded-xl border border-[#ffd36b]/30 bg-[#f5a524] text-[#18200f] shadow-[0_8px_24px_rgba(245,165,36,.25)] transition-transform duration-200 group-hover:-rotate-6">
@@ -54,7 +54,7 @@ export default function SiteHeader() {
             <span className="hidden xl:inline">Copiar IP</span>
             <span className="xl:hidden">IP</span>
           </button>
-          <a href={DISCORD_URL} target="_blank" rel="noreferrer" className="rounded-xl bg-[#70b653] px-4 py-2.5 text-sm font-extrabold text-[#0f1b0c] shadow-[0_8px_20px_rgba(112,182,83,.22)] transition hover:-translate-y-0.5 hover:bg-[#8dcb6f]">
+          <a href={DISCORD_URL} target="_blank" rel="noreferrer" className="rounded-xl bg-[#f2a81d] px-4 py-2.5 text-sm font-extrabold text-[#1d1503] shadow-[0_8px_20px_rgba(245,165,36,.22)] transition hover:-translate-y-0.5 hover:bg-[#ffc94d]">
             Discord
           </a>
         </div>
@@ -64,12 +64,12 @@ export default function SiteHeader() {
         </button>
       </div>
       {open && (
-        <div className="border-t border-white/10 bg-[#11190f] px-5 pb-5 pt-3 lg:hidden">
+        <div className="border-t border-white/10 bg-[#1a1407] px-5 pb-5 pt-3 lg:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col gap-1" aria-label="Navegación móvil">
             {navigation.map((item) => <Link key={item.href} href={item.href} onClick={() => setOpen(false)} className={`rounded-xl px-3 py-3 font-semibold ${(item.href === "/admin" ? location.startsWith("/admin") : location === item.href) ? "bg-white/5 text-[#ffd36b]" : "text-white/80 hover:bg-white/5 hover:text-[#ffd36b]"}`}>{item.label}</Link>)}
             <div className="mt-2 flex gap-2 border-t border-white/10 pt-4 sm:hidden">
               <button onClick={copyServerIp} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#ffd36b] px-3 py-3 font-bold text-[#1b220f]"><Copy className="h-4 w-4" />Copiar IP</button>
-              <a href={DISCORD_URL} target="_blank" rel="noreferrer" className="flex-1 rounded-xl bg-[#70b653] px-3 py-3 text-center font-bold text-[#0f1b0c]">Discord</a>
+              <a href={DISCORD_URL} target="_blank" rel="noreferrer" className="flex-1 rounded-xl bg-[#f2a81d] px-3 py-3 text-center font-bold text-[#1d1503]">Discord</a>
             </div>
           </nav>
         </div>

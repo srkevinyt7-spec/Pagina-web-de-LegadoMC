@@ -5,7 +5,7 @@ import { trpc } from "@/lib/trpc";
 import { Eye, EyeOff, Loader2, MessageSquareText, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 
-const statusStyle = { visible: "border-[#70b653]/25 bg-[#70b653]/10 text-[#386d22]", oculto: "border-[#ffd36b]/30 bg-[#ffd36b]/10 text-[#8b6111]", eliminado: "border-red-300/25 bg-red-300/10 text-red-700" } as const;
+const statusStyle = { visible: "border-[#f2a81d]/25 bg-[#f2a81d]/10 text-[#386d22]", oculto: "border-[#ffd36b]/30 bg-[#ffd36b]/10 text-[#8b6111]", eliminado: "border-red-300/25 bg-red-300/10 text-red-700" } as const;
 
 export default function AdminComments() {
   const utils = trpc.useUtils();

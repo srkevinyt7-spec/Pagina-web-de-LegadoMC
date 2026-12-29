@@ -24,7 +24,7 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
     content:
       "Renovamos el sitio web de LegadoMC Network: textos actualizados, reglas claras y simples, tienda sincronizada con Tip4Serv y una sección de Novedades que por fin se puede comentar.\n\nEn esta versión (GitHub Pages) tu cuenta se guarda únicamente en este navegador: puedes registrarte, iniciar sesión, editar tu perfil y comentar novedades desde aquí. Las cuentas del servidor con base de datos llegarán con la versión completa. Mientras tanto, entra al reino, vota por LegadoMC para ganar Vote Key y XP, y únete al Discord oficial.",
     category: "importante",
-    imageUrl: null,
+    imageUrl: `${import.meta.env.BASE_URL}storage/legadomc-navidad.jpg`,
     imageSpoiler: false,
     isFeatured: true,
     publishedAt: "2026-12-28T12:00:00.000Z",

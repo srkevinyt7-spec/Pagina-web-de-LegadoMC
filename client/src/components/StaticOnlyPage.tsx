@@ -9,7 +9,7 @@ import { Link } from "wouter";
 // asi que en vez de mostrar errores se explica la situacion con claridad.
 export default function StaticOnlyPage() {
   return (
-    <div className="min-h-screen bg-[#10180e] text-white">
+    <div className="min-h-screen bg-[#171106] text-white">
       <SiteHeader />
       <main className="pt-20">
         <section className="container py-16 sm:py-20">
@@ -22,7 +22,7 @@ export default function StaticOnlyPage() {
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
               <Link
                 href="/"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#ffd36b] px-5 py-3 text-sm font-extrabold text-[#17200e] transition hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#ffd36b] px-5 py-3 text-sm font-extrabold text-[#1d1503] transition hover:-translate-y-0.5"
               >
                 Ir al inicio <ArrowRight className="h-4 w-4" />
               </Link>

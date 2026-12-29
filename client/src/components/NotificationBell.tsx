@@ -47,7 +47,7 @@ export function NotificationBell() {
     <div className="relative">
       <button onClick={() => setOpen(!open)} className="relative grid h-10 w-10 place-items-center rounded-xl border border-white/10 text-white/80 transition hover:bg-white/10 hover:text-[#ffd36b]" aria-label="Preferencias de avisos">
         {enabled ? <BellRing className="h-4.5 w-4.5 text-[#ffd36b]" /> : <Bell className="h-4.5 w-4.5" />}
-        {enabled && <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-[#70b653]" />}
+        {enabled && <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-[#f2a81d]" />}
       </button>
       {open && (
         <div className="absolute right-0 top-12 w-[min(24rem,calc(100vw-2rem))] rounded-2xl border border-white/12 bg-[#172015] p-5 shadow-2xl shadow-black/40">

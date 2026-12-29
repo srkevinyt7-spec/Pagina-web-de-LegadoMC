@@ -2,7 +2,7 @@ export const SERVER_IP = "ext3.bytte.cloud:8742";
 export const DISCORD_URL = "https://discord.gg/D4Ah4prfxN";
 export const X_URL = "https://x.com/LegadoMCNetwork";
 export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-aventura_143642f5.jpeg`;
-export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla_1d327a93.jpeg`;
+export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla-atardecer.jpeg`;
 
 export const missionPaths = [
   { title: "Misiones y diarias", text: "Quests y misiones diarias con recompensas por avanzar a tu ritmo." },
@@ -65,5 +65,5 @@ export const categoryStyles = {
   actualizacion: "bg-sky-400/15 text-sky-200 ring-sky-300/20",
   evento: "bg-[#ffd36b]/15 text-[#ffdf90] ring-[#ffd36b]/25",
   importante: "bg-orange-400/15 text-orange-200 ring-orange-300/25",
-  comunidad: "bg-emerald-400/15 text-emerald-200 ring-emerald-300/25",
+  comunidad: "bg-amber-400/15 text-amber-200 ring-amber-300/25",
 } as const;
