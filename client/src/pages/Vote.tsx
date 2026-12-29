@@ -41,9 +41,7 @@ export default function Vote() {
   useEffect(() => setVoted(loadVotes()), []);
   const count = voteSites.filter((site) => voted[site.id]).length;
 
-  const handleVote = (site: (typeof voteSites)[number]) => {
-    window.open(site.url, "_blank", "noopener,noreferrer");
-    const next = { ...voted, [site.id]: true };
+  const persist = (next: Record<string, boolean>) => {
     setVoted(next);
     try {
       localStorage.setItem(`legadomc-votes-${todayKey()}`, JSON.stringify(next));
@@ -51,6 +49,13 @@ export default function Vote() {
       // El registro es solo una ayuda visual en este navegador.
     }
   };
+  // Paso 1: solo abre el sitio de votos. NO marca nada.
+  const handleVote = (site: (typeof voteSites)[number]) => {
+    window.open(site.url, "_blank", "noopener,noreferrer");
+  };
+  // Paso 2: el jugador confirma manualmente que ya votó.
+  const markVoted = (site: (typeof voteSites)[number]) => persist({ ...voted, [site.id]: true });
+  const unmarkVoted = (site: (typeof voteSites)[number]) => persist({ ...voted, [site.id]: false });
 
   return (
     <div className="min-h-screen bg-[#171106] text-white">
@@ -58,13 +63,13 @@ export default function Vote() {
       <main className="pt-20">
         <section className="relative overflow-hidden border-b border-white/10 bg-[#241a09] py-20">
           <div className="absolute -left-16 top-0 h-64 w-64 rounded-full bg-[#f5a524]/10 blur-3xl" />
-          <div className="container relative max-w-5xl">
+          <div className="container relative text-center">
             <p className="eyebrow">Sistema de votos</p>
             <h1 className="mt-4 font-display text-5xl sm:text-6xl">Vota por LegadoMC</h1>
-            <p className="mt-5 max-w-3xl text-lg leading-8 text-white/65">
+            <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-white/65">
               Cada voto en las listas de servidores da <span className="font-bold text-[#ffe3a4]">Vote Key y XP</span> dentro del servidor — el mismo sistema que el comando <span className="font-bold text-[#ffe3a4]">/votar</span> en el juego. Vota en los 3 sitios, vuelve a jugar y reclama tu recompensa.
             </p>
-            <div className="mt-8 max-w-xl rounded-3xl border border-white/10 bg-black/20 p-5">
+            <div className="mx-auto mt-8 max-w-xl rounded-3xl border border-white/10 bg-black/20 p-5 text-left">
               <div className="flex items-center justify-between gap-4">
                 <p className="inline-flex items-center gap-2 font-bold text-white"><Trophy className="h-5 w-5 text-[#ffd36b]" />Votos de hoy</p>
                 <span className="font-display text-2xl text-[#ffd36b]">{count}/3</span>
@@ -72,7 +77,7 @@ export default function Vote() {
               <div className="mt-4 h-3 overflow-hidden rounded-full bg-white/10" role="progressbar" aria-valuenow={count} aria-valuemin={0} aria-valuemax={3}>
                 <div className="h-full rounded-full bg-gradient-to-r from-[#f5a524] to-[#ffd36b] transition-all duration-500" style={{ width: `${(count / voteSites.length) * 100}%` }} />
               </div>
-              <p className="mt-3 text-xs leading-5 text-white/45">El registro diario se guarda en tu navegador y se reinicia cada día. Marca tu voto después de votar en la página del sitio.</p>
+              <p className="mt-3 text-xs leading-5 text-white/45">Al dar clic en “Votar ahora” no se marca nada: usa el botón “Ya voté” solo después de completar tu voto en la página del sitio. El registro diario se guarda en tu navegador y se reinicia cada día; la recompensa real (Vote Key + XP) la valida el servidor al recibir el voto.</p>
             </div>
           </div>
         </section>
@@ -88,9 +93,8 @@ export default function Vote() {
                   </div>
                   <h2 className="mt-6 font-display text-2xl leading-tight">{site.name}</h2>
                   <p className="mt-3 text-sm leading-6 text-white/60">{site.description}</p>
-                  <button type="button" onClick={() => handleVote(site)} className={`mt-auto inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3.5 pt-3.5 text-sm font-extrabold transition ${done ? "mt-6 border border-[#ffd36b]/40 bg-white/[.04] text-[#ffe3a4] hover:bg-white/[.08]" : "mt-6 bg-[#f2a81d] text-[#1d1503] shadow-lg shadow-[#f5a524]/15 hover:-translate-y-0.5 hover:bg-[#ffc94d]"}`}>
-                    {done ? <><Check className="h-4 w-4" />Votar otra vez</> : <><Sparkles className="h-4 w-4" />Votar ahora<ExternalLink className="h-4 w-4" /></>}
-                  </button>
+                  <div className="mt-auto flex gap-2 pt-6"><button type="button" onClick={() => handleVote(site)} className={`inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-extrabold transition ${done ? "border border-[#ffd36b]/40 bg-white/[.04] text-[#ffe3a4] hover:bg-white/[.08]" : "bg-[#f2a81d] text-[#1d1503] shadow-lg shadow-[#f5a524]/15 hover:-translate-y-0.5 hover:bg-[#ffc94d]"}`}>
+                    {done ? <><Check className="h-4 w-4" />Votar otra vez</> : <><Sparkles className="h-4 w-4" />Votar ahora<ExternalLink className="h-4 w-4" /></>}</button>{done ? <button type="button" onClick={() => unmarkVoted(site)} className="inline-flex items-center justify-center rounded-xl border border-white/15 bg-transparent px-3 py-3 text-xs font-bold text-white/55 transition hover:bg-white/[.06] hover:text-white">Desmarcar</button> : <button type="button" onClick={() => markVoted(site)} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#ffd36b]/40 bg-[#ffd36b]/10 px-4 py-3 text-sm font-extrabold text-[#ffe3a4] transition hover:bg-[#ffd36b]/20"><Check className="h-4 w-4" />Ya voté</button>}</div>
                 </article>
               );
             })}
