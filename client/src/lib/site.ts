@@ -1,7 +1,7 @@
 export const SERVER_IP = "ext3.bytte.cloud:8742";
 export const DISCORD_URL = "https://discord.gg/D4Ah4prfxN";
 export const X_URL = "https://x.com/LegadoMCNetwork";
-export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-aventura_143642f5.jpeg`;
+export const HERO_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-hero-atardecer.jpeg`;
 export const ISLAND_IMAGE = `${import.meta.env.BASE_URL}storage/legadomc-isla-atardecer.jpeg`;
 
 export const missionPaths = [
