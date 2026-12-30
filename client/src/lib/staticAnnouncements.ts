@@ -18,11 +18,11 @@ export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
     id: -15,
     slug: "autoclicker-de-legadomc-para-pc",
-    title: "Auto Clicker de LegadoMC para PC (descarga gratuita)",
+    title: "Auto Clicker de LegadoMC para PC",
     excerpt:
-      "Te regalamos nuestro Auto Clicker para PC: intervalo personalizable, desfase aleatorio, grabar y reproducir clics, y atajo F6. Descárgalo desde el botón de la portada.",
+      "Te presentamos nuestro Auto Clicker para PC: intervalo personalizable, desfase aleatorio, grabar y reproducir clics, y atajo F6.",
     content:
-      "Publicamos el Auto Clicker oficial de LegadoMC para PC, gratis desde esta web (botón «Descargar Auto Clicker» en la portada). Es el mismo estilo del OP Auto Clicker: intervalo por horas/minutos/segundos/milisegundos, clic simple o doble, botón izquierdo/derecho/medio, repetir hasta detener o un número fijo de veces, posición actual o fija, desfase aleatorio y grabación/reproducción de tus clics.\n\nSe controla con F6 para iniciar/detener (puedes cambiarlo en Configurar atajo), y la grabación se controla con CTRL+1 (reproducir) y CTRL+3 (grabar). Úsalo con responsabilidad: respeta las reglas de cada juego.",
+      "Presentamos el Auto Clicker oficial de LegadoMC para PC, creado para nuestra comunidad. Es el mismo estilo del OP Auto Clicker: intervalo por horas/minutos/segundos/milisegundos, clic simple o doble, botón izquierdo/derecho/medio, repetir hasta detener o un número fijo de veces, posición actual o fija, desfase aleatorio y grabación/reproducción de tus clics.\n\nSe controla con F6 para iniciar/detener (puedes cambiarlo en Configurar atajo), y la grabación se controla con CTRL+1 (reproducir) y CTRL+3 (grabar). Úsalo con responsabilidad: respeta las reglas de cada juego.",
     category: "web",
     imageUrl: null,
     imageSpoiler: false,
