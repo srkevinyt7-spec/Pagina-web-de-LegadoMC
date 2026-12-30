@@ -16,6 +16,20 @@ export type StaticAnnouncement = {
 
 export const STATIC_ANNOUNCEMENTS: StaticAnnouncement[] = [
   {
+    id: -15,
+    slug: "autoclicker-de-legadomc-para-pc",
+    title: "Auto Clicker de LegadoMC para PC (descarga gratuita)",
+    excerpt:
+      "Te regalamos nuestro Auto Clicker para PC: intervalo personalizable, desfase aleatorio, grabar y reproducir clics, y atajo F6. Descárgalo desde el botón de la portada.",
+    content:
+      "Publicamos el Auto Clicker oficial de LegadoMC para PC, gratis desde esta web (botón «Descargar Auto Clicker» en la portada). Es el mismo estilo del OP Auto Clicker: intervalo por horas/minutos/segundos/milisegundos, clic simple o doble, botón izquierdo/derecho/medio, repetir hasta detener o un número fijo de veces, posición actual o fija, desfase aleatorio y grabación/reproducción de tus clics.\n\nSe controla con F6 para iniciar/detener (puedes cambiarlo en Configurar atajo), y la grabación se controla con CTRL+1 (reproducir) y CTRL+3 (grabar). Úsalo con responsabilidad: respeta las reglas de cada juego.",
+    category: "web",
+    imageUrl: null,
+    imageSpoiler: false,
+    isFeatured: false,
+    publishedAt: "2026-12-30T02:00:00.000Z",
+  },
+  {
     id: -14,
     slug: "sistema-de-votos-en-la-web",
     title: "Nuevo sistema de votos en la web",
